@@ -1,6 +1,6 @@
 # SalesIQ | Governed multi-agent analytics
 
-**An AI technical program management portfolio project by Gopakumar Nair.** SalesIQ answers a common business question: *How did sales in a market perform against the original forecast?* It uses synthetic consumer-electronics data. It is not an employer system and does not serve real customers.
+ SalesIQ answers a common business question: *How did sales in a market perform against the original forecast?* It uses synthetic consumer-electronics data. It is not an employer system and does not serve real customers.
 
 ## Try a sample
 
