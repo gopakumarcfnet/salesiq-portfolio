@@ -2,6 +2,15 @@
 
  SalesIQ answers a common business question: *How did sales in a market perform against the original forecast?* It uses synthetic consumer-electronics data. It is not an employer system and does not serve real customers.
 
+
+## Portfolio deep dives
+
+| Document | Focus |
+|---|---|
+| [AI TPM case study](docs/AI-TPM-CASE-STUDY.md) | Delivery phases, risks, incident response and lessons |
+| [Architecture and decision records](docs/ARCHITECTURE-DECISIONS.md) | System design and engineering trade-offs |
+| [Evaluation and reliability](docs/EVALUATION-RELIABILITY.md) | Observed results, defects and proposed release gates |
+
 ## Try a sample
 
 > Give me Germany’s sales summary and a separate assessment against its original forecast.
